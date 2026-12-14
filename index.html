@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Workars.com | Work with context</title>
+<link rel="canonical" href="https://workars.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Workars.com" />
+<meta property="og:title" content="Workars.com | Work with context" />
+<meta property="og:url" content="https://workars.com/" />
+    <meta name="description" content="Workars.com is a static concept for discovering work and showing project-based profiles." />
+    <link rel="stylesheet" href="styles.css?v=20261202b" />
+  </head>
+  <body class="workars-page">
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand workars-brand" href="index.html">
+          <span class="logo">W</span>
+          <span>Workars.com</span>
+        </a>
+        <nav aria-label="Main navigation">
+          <a href="industries.html">Opportunities</a>
+          <a href="portfolios.html">Profiles</a>
+        </nav>
+        <a class="primary-button workars-nav-cta" href="#waitlist">Join the waitlist</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="workars-hero">
+        <div class="container workars-hero-inner">
+          <div>
+            <span class="eyebrow">A network with clear boundaries</span>
+            <h1>Find work that fits you.<br /><span>See the context.</span></h1>
+            <p>Explore opportunities, review a person or place's profile, check their reputation and make a decision.</p>
+            <div class="cta-row">
+              <a class="primary-button" href="industries.html">Explore opportunities</a>
+              <a class="secondary-button" href="portfolios.html">Explore profiles</a>
+            </div>
+          </div>
+          <aside class="workars-hero-card">
+            <span class="workars-card-label">The Workars idea</span>
+            <strong>Trustworthy opportunities with context.</strong>
+            <p>Other people's comments and reviews help us make an informed decision; however, they are no guarantee.</p>
+            <p class="workars-slogan">Planning your future is like time travel. Today is tomorrow's yesterday. So do not leave for tomorrow what you can do for yourself today. Act today and tomorrow we celebrate.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section id="industries" class="section">
+        <div class="container">
+          <div class="section-heading narrow">
+            <span class="eyebrow">Opportunities and Profiles</span>
+          </div>
+          <div class="workars-track-grid">
+            <article class="workars-track">
+              <span class="track-kicker">For people looking for work</span>
+              <h3>Find work and create a profile</h3>
+              <p>Explore Opportunities and see an example profile. (Creating a profile is not yet available.)</p>
+              <div class="cta-row">
+                <a class="primary-button" href="industries.html">Explore Opportunities</a>
+                <a class="secondary-button" href="profile.html">See example profile</a>
+              </div>
+            </article>
+            <article class="workars-track workars-track-portfolios">
+              <span class="track-kicker">For employers</span>
+              <h3>Explore profiles</h3>
+              <p>See how Profiles could help employers explore people's work. (The examples are fictional and hiring is not available from here.)</p>
+              <a class="primary-button" href="portfolios.html">Explore Profiles</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt-bg">
+        <div class="container workars-directory-trust">
+          <div>
+            <span class="eyebrow">Community reputation · Laurel</span>
+            <h2>Share a work experience with context.</h2>
+            <p>Laurel is the proposed profiles section of Workars: the bust of a person or a company, with its wall of comments and reviews — every one a Triumphal Crown — its portfolios of work, and the Aura Trust reputation system. Laurel profiles can be discovered through Opportunities.</p>
+          </div>
+          <div>
+            <p class="workars-trust-note">(Reports are not proof by themselves and do not produce a verified reputation score.)</p>
+            <p class="workars-trust-note">(The prototype has no accounts, identity checks, posts, or protected anonymity. Every example is fictional.)</p>
+            <a class="layer-link" href="laurel.html">Explore Laurel →</a>
+          </div>
+        </div>
+      </section>
+
+
+      <section id="waitlist" class="section">
+        <div class="container workars-waitlist">
+          <div>
+            <span class="eyebrow">Waitlist</span>
+            <h2>Be the first to know when Workars opens.</h2>
+            <p>Leave your email and tell us whether you are looking for work or hiring. We will only use it to tell you about Workars.</p>
+          </div>
+          <form class="workars-waitlist-form" id="waitlist-form" novalidate>
+            <label for="waitlist-email">Email</label>
+            <input id="waitlist-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com" />
+            <label for="waitlist-role">I am</label>
+            <select id="waitlist-role" name="role" required>
+              <option value="worker" selected>Employee or Worker</option>
+              <option value="employer">Employer or Client</option>
+              <option value="collaborator">Collaborator at Workars</option>
+            </select>
+            <label class="waitlist-consent"><input type="checkbox" name="consent" required /> <span>I agree to receive emails about Workars. (You can cancel it at any time).</span></label>
+            <input class="waitlist-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <button class="primary-button" type="submit">Join the waitlist</button>
+            <p class="waitlist-status" role="status" aria-live="polite"></p>
+            <p class="waitlist-fineprint"><a href="privacy.html">Privacy</a></p>
+          </form>
+        </div>
+      </section>
+
+      <aside class="info-card workars-notice" role="note">
+        Concept prototype. No accounts, live opportunities, or verified profiles yet. The waitlist only collects an email address.
+      </aside>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <a href="index.html">Workars.com</a>
+        <span><a href="industries.html">Opportunities</a> <span class="footer-separator">•</span> <a href="portfolios.html">Profiles</a> <span class="footer-separator">•</span> <a href="laurel.html">Laurel</a> <span class="footer-separator">•</span> <a href="aura.html">Aura Trust</a> <span class="footer-separator">•</span> <a href="privacy.html">Privacy</a> <span class="footer-separator">•</span> <a href="terms.html">Terms</a></span>
+      </div>
+    </footer>
+    <script src="i18n.js?v=20261202b" defer></script>
+    <script src="ambient.js?v=20261207" defer></script>
+    <script src="waitlist.js?v=20261202b" defer></script>
+  </body>
+</html>
